@@ -34,6 +34,10 @@ const Footer: React.FC = () => {
               <span>hello@gamersdigital.com</span>
             </a>
 
+            <Link href="/support/cruise-clues" className="text-gray-600 hover:underline">
+              Cruise Clues support &amp; privacy
+            </Link>
+
             {/* Social Icons */}
             <div className="flex gap-5 ">
               <a
